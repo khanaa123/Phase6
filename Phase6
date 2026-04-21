@@ -1,0 +1,26 @@
+Phase 6: Security recommendations
+
+a.	What is your security recommendation? Why did you choose it?
+App needs to be not asking permission for unnecessary features. For example: Mic, photo access, contacts etc.…
+
+b.	Who does the recommendation benefit (end-user, developer, etc.)?
+Users are getting the benefits from that protection. If we are not setting that security recommendation, user may cause privacy violation.
+
+c.	If the recommendation was found somewhere other than the provided checklist, include a link to it. 
+This solution comes from the link that you gave to us.
+https://github.com/muellerberndt/android_app_security_checklist
+
+d.	When would the recommendation have to be implemented (based on how serious the security risk is)?
+It’s in AndroidManifest.xml. 
+Risk may issue medium to high.
+
+e.	Why do you think your project needs your recommendation?
+On our small game app we don’t need to get specific permission to ask, also we don’t need to access to any features on your phone. From my side of view, it’s a very well fit on our app.
+
+f.	How do you think your recommendation could be applied?
+By using AndroidManifest.xml remove unnecessary permition inside the app. That’s not very complicated to apply on our app
+
+i.	How feasible would the implementation be?
+It will take 15-30 min. What we need to get done is open AndroidManifest.xml remove unnecessary permissions from there. 
+It will be no cost. Anybody who knows little bit of knowledge about android development can do it easily. 
+We don’t need to add or implement new codes. And it won’t affect structure of source code.
